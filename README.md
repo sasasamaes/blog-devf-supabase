@@ -22,8 +22,10 @@ Blog en producción con **CRUD de posts**, **auth email/password**, diseño **re
 
 ## Demo
 
-- **Producción:** *(se rellena tras el deploy — URL `*.vercel.app`)*
-- **Repo:** *(se rellena tras `gh repo create`)*
+| | Link |
+|--|------|
+| **App en producción** | https://blog-devf-supabase.vercel.app |
+| **Repositorio (público)** | https://github.com/sasasamaes/blog-devf-supabase |
 
 ---
 
@@ -61,6 +63,7 @@ Blog en producción con **CRUD de posts**, **auth email/password**, diseño **re
 git clone https://github.com/sasasamaes/blog-devf-supabase.git
 cd blog-devf-supabase
 npm install
+# o: git clone git@github.com:sasasamaes/blog-devf-supabase.git
 ```
 
 ### 2. Variables de entorno
@@ -159,13 +162,13 @@ Copia y pega:
 ```
 📌 Blog DevF — React + Supabase
 
-🔗 App: https://TU-APP.vercel.app
+🔗 App:  https://blog-devf-supabase.vercel.app
 📦 Repo: https://github.com/sasasamaes/blog-devf-supabase
 
-✅ CRUD posts (Supabase REST)
-✅ Auth email/password
-✅ Responsive
-✅ README + deploy free (Vercel + Supabase)
+✅ CRUD posts (Supabase REST: create, read, update, delete)
+✅ Auth email/password (Supabase Auth)
+✅ Responsive design
+✅ README + deploy free (Vercel + Supabase Free)
 ```
 
 ---
